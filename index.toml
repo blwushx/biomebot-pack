@@ -1,0 +1,11 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/biomebot.pw.toml"
+hash = "dc0433412ddc4d0d28d5c00e987528b114d5d2bb88fdbc288c27651a1db8064c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "3c8f8c14a65580396b09394712912995181a3d54deb05a3929accdffcdb88c23"
+metafile = true
