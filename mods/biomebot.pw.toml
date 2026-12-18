@@ -3,6 +3,6 @@ filename = "biomebot-1.0.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/blwushx/biomebot-pack/releases/download/b20261217-213053/biomebot-1.0.0.jar"
+url = "https://github.com/blwushx/biomebot-pack/releases/download/b20261218-150802/biomebot-1.0.0.jar"
 hash-format = "sha256"
-hash = "9d9686956fafb4a60053ef5d814cf7fc0dae113013b6076c92e9adad2288b9a9"
+hash = "533d2ab7ccb749fecd0b5a996216ef19f97d9a6c9bab5ffd15b98a93d59be3d2"
