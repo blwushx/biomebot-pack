@@ -1,3 +1,3 @@
-b20261221-182716
-https://github.com/blwushx/biomebot-pack/releases/download/b20261221-182716/biomebot-1.0.0.jar
-806a87c2e08152a40cfee860dbeb7fe90e2d3b0d451d4d2a1def5ee8a40bd6cb
+b20261223-143933
+https://github.com/blwushx/biomebot-pack/releases/download/b20261223-143933/biomebot-1.0.0.jar
+0d40bd77b12e00aac707a116ad78ee6dad2cfcc596cc59a5be679cc9deeeaeab
