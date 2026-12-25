@@ -1,11 +1,11 @@
 name = "Biomebot"
-version = "b20261225-092839"
+version = "b20261225-095349"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "383fa07f468f440b5eb882c7e97e4891dd5cb3f168f2fefa81f5d19f9a04f462"
+hash = "af7fdfd56b53737beb5145c18e2381c08655de2a24f6a6c31b72b3210dbb9b08"
 
 [versions]
 minecraft = "26.4"
