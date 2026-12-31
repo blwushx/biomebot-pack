@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/biomebot.pw.toml"
-hash = "4a7527695a20951f99580500c1c4a62fbefbec2559a1759937cfe76ba9d7baec"
+hash = "766bb20d51632896c0159383e94f5416f086c9cc2215835913c480ec3921f94e"
 metafile = true
 
 [[files]]
